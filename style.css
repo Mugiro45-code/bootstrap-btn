@@ -1,0 +1,14 @@
+.card{
+    margin: 20px;
+}
+.bootstrap-card{
+    display: flex;
+}
+
+.slide{
+    margin: 10px;
+}
+
+.center{
+    justify-items: center;
+}
